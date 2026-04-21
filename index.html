@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hand Care & Skin Integrity</title>
+    
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <style>
+        /* Custom Animations and Scrollbar Hiding */
+        @keyframes fadeInUpCentered {
+            from { opacity: 0; transform: translate(-50%, calc(-50% + 10px)) scale(0.95); }
+            to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+        }
+        .animate-fade-in-up-centered {
+            animation: fadeInUpCentered 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        
+        /* Utility class to trigger reflow for animation restarting */
+        .reanimate {
+            animation: none;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-[#F2F2F2] flex flex-col items-center justify-center p-4 md:p-8 font-sans text-slate-800">
+
+    <div class="text-center max-w-2xl mb-12">
+        <h1 class="text-3xl md:text-4xl font-bold text-[#532A8C] mb-3">
+            Principles of Hand Care & Skin Integrity
+        </h1>
+        <p class="text-lg text-[#9D8ABB]">
+            Select a number to explore the core principles of maintaining healthy hands for clinical practice.
+        </p>
+    </div>
+
+    <!-- Main Container -->
+    <div class="relative w-full max-w-lg aspect-square select-none mx-auto">
+        
+        <!-- Hand Image Base -->
+        <img 
+            src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZlcnNpb249IjEuMSIgeG1sbnM6eGxpbms9Imh0dHA6Ly93d3cudzMub3JnLzE5OTkveGxpbmsiIHdpZHRoPSI1MTIiIGhlaWdodD0iNTEyIiB4PSIwIiB5PSIwIiB2aWV3Qm94PSIwIDAgMzIgMzIiIHN0eWxlPSJlbmFibGUtYmFja2dyb3VuZDpuZXcgMCAwIDUxMiA1MTIiIHhtbDpzcGFjZT0icHJlc2VydmUiIGNsYXNzPSIiPjxnPjxwYXRoIGQ9Ik0xNS4wMSAzMWMtNi4yNCAwLTcuNzUtNS43LTguNjgtOS4yNS0uMy0xLjEzLS41Ni0yLjEtLjg3LTIuNjFMMS4xNCAxMS40QTEuNzIgMS43MiAwIDAgMSAxIDEwLjA1Yy4xNS0uNS41MS0uOTIuOTctMS4xNi45LS40NyAxLjk2LS4xOSAyLjQ3LjY1TDguNiAxNi40Yy4wNC4wNy4xNC4yMy4yLjI2LS4wMy0uMDUtLjEtLjI0LS4xMi0uM0w0Ljk1IDYuNThjLS4zNS0xIC4xNS0yLjEzIDEuMTEtMi41M2EyLjAzIDIuMDMgMCAwIDEgMS41NS0uMDFjLjQ5LjIuODcuNTYgMS4wNyAxLjAzbDQgOS42Yy4wNS4xNC4wOS4yLjEyLjIzIDAtLjAzIDAtLjExLS4wMy0uMjNMMTAuNDYgMy41Yy0uMjEtMS4xNS42LTIuMjQgMS44My0yLjQ4IDEuMDktLjIxIDIuMjUuNTQgMi40OSAxLjU4bDIuMzMgMTAuODhjLjA0LjE3LjA3LjIyLjA5LjI0LS4wMS0uMDQgMC0uMTggMC0uMjNsLjExLTkuMjljLS4wMS0uNDguMjItMS4wMi42LTEuNC4zOS0uMzkuODctLjU5IDEuNDctLjU4IDEuMjcuMDIgMi4wMiAxLjA5IDIgMi4xMWwuMDIgMTAuMDhjLS4wMiAxLjMxLjM3IDIuNzcuOTggMy43Mi4wOS4xMy4yMy4yOS40My4zLjE5LjAzLjQxLS4xMi41OS0uMzUuNzYtLjk0IDEuOS0yLjMgMy4xMS0zLjMuNjctLjU2IDEuNTUtLjggMi40My0uNjYuODkuMTUgMS42Ny42OCAyLjE1IDEuNDZhLjUuNSAwIDAgMS0uMDguNjJsLTEuNDMgMS4zOGExMy44ODEgMTMuODgxIDAgMCAwLTMuMjIgNC44M2MtLjg1IDIuMTItMS43MyAzLjg5LTIuNiA1LjI0LTEuNDggMi4yOS0zLjU4IDIuNjMtNS42MiAyLjk2bC0uODguMTVjLS44MS4xNy0xLjU2LjI0LTIuMjUuMjR6TTIuODggOS42NmMtLjE1IDAtLjI5LjA0LS40NC4xMWgtLjAxYy0uMjMuMTItLjQxLjMzLS40OC41Ny0uMDQuMTQtLjA3LjM1LjA1LjU3bDQuMzEgNy43MmMuMzguNjIuNjYgMS42Ni45OCAyLjg3IDEuMDcgNC4wNyAyLjU0IDkuNjUgOS43OCA4LjMxLjMtLjA2LjYtLjEuOS0uMTUgMS45OC0uMzIgMy43LS42IDQuOTQtMi41Mi44NC0xLjMgMS42OS0zLjAxIDIuNTItNS4wNy44LTEuOTggMS45Ni0zLjcyIDMuNDYtNS4xN2wxLjEyLTEuMDhjLS4zMi0uMzYtLjc1LS42LTEuMjItLjY4LS41OS0uMS0xLjE4LjA2LTEuNjIuNDQtMS4xNC45NS0yLjI0IDIuMjYtMi45NyAzLjE2LS4zOS40OC0uOS43NC0xLjQyLjcyLS40OC0uMDItLjkxLS4yOS0xLjIyLS43Ni0uNzMtMS4xMy0xLjE2LTIuNzYtMS4xNC00LjI3bC0uMDMtMTAuMWMwLS4yOS0uMTctMS4wOC0xLjAyLTEuMWEuOTMuOTMgMCAwIDAtLjc0LjI5Yy0uMjIuMjItLjMxLjUtLjMxLjY4bC0uMTEgOS4yOWMtLjA4Ljk0LS41NiAxLjE3LS45NCAxLjIxLS4zMy4wMy0uOTEtLjA2LTEuMTMtLjk4TDEzLjggMi44MWMtLjExLS41Mi0uNzYtLjkxLTEuMzItLjgxLS43Ny4xNS0xLjEzLjc5LTEuMDQgMS4zMWwyLjMyIDExLjE1Yy4xOC44NS0uMjMgMS4yOC0uNjggMS40LS4yLjA2LS45Mi4yLTEuMzItLjgybC00LTkuNTlhLjg2Ni44NjYgMCAwIDAtLjUxLS40OGMtLjI2LS4xLS41NS0uMS0uNzkgMC0uNDguMi0uNzQuNzgtLjU3IDEuMjZsMy43MiA5Ljc4Yy4zNC45My0uMDIgMS4zNS0uMzkgMS41My0uMzIuMTYtLjkzLjI5LTEuNDctLjYxbC00LjE2LTYuODhhLjgxNy44MTcgMCAwIDAtLjcxLS4zOXoiIGZpbGw9IiM1MzJhOGMiIG9wYWNpdHk9IjEiIGRhdGEtb3JpZ2luYWw9IiMwMDAwMDAiIGNsYXNzPSIiPjwvcGF0aD48L2c+PC9zdmc+" 
+            alt="Hand Background" 
+            class="absolute inset-0 w-full h-full object-contain drop-shadow-sm"
+        />
+
+        <!-- Interactive Widget Hub -->
+        <div id="widget-hub" class="absolute z-10" style="top: 66%; left: 51%;">
+            
+            <!-- Central Content Area -->
+            <div id="content-circle" class="absolute transform -translate-x-1/2 -translate-y-1/2 w-64 h-64 md:w-72 md:h-72 rounded-full bg-white/95 backdrop-blur-md border-4 border-[#532A8C] shadow-2xl flex flex-col items-center justify-center p-6 md:p-8 text-center animate-fade-in-up-centered z-20">
+                <span id="content-id" class="w-8 h-8 md:w-10 md:h-10 rounded-full bg-[#C3ACE8] text-[#532A8C] flex items-center justify-center font-bold mb-2 md:mb-3 text-sm md:text-base">
+                    1
+                </span>
+                <h2 id="content-title" class="text-sm md:text-base font-bold text-[#532A8C] mb-1 md:mb-2 leading-tight">
+                    Skin Integrity
+                </h2>
+                <p id="content-text" class="text-xs md:text-sm text-[#532A8C] leading-snug overflow-y-auto no-scrollbar">
+                    Hand hygiene is only effective if the skin is intact. Damaged skin (cracks, dermatitis, or cuts) can harbor colonies of bacteria that are impossible to wash away.
+                </p>
+            </div>
+
+            <!-- Orbiting Satellite Buttons will be injected here by JS -->
+            <div id="satellite-container"></div>
+
+        </div>
+
+    </div>
+
+    <!-- JavaScript to handle interactivity -->
+    <script>
+        const principles = [
+            {
+                id: 1,
+                title: "Skin Integrity",
+                text: "Hand hygiene is only effective if the skin is intact. Damaged skin (cracks, dermatitis, or cuts) can harbor colonies of bacteria that are impossible to wash away."
+            },
+            {
+                id: 2,
+                title: "Maintaining Intact Skin",
+                text: "Use practice-approved, medical-grade moisturisers frequently to prevent drying and cracking caused by repeated washing."
+            },
+            {
+                id: 3,
+                title: "Fingernails",
+                text: "Must be kept short and clean. Artificial nails (acrylics, gels, or wraps) and nail polish are strictly prohibited in clinical areas."
+            },
+            {
+                id: 4,
+                title: "Jewellery & Watches",
+                text: "The 'wrist to fingertips' area must be clear. Watches, rings, and bracelets must be removed before clinical work."
+            },
+            {
+                id: 5,
+                title: "Precaution",
+                text: "Active skin conditions or breaks in the skin must be covered with a water-resistant occlusive dressing. If condition prevents hygiene, do not perform clinical duties."
+            }
+        ];
+
+        let activeId = 1;
+
+        // Elements
+        const container = document.getElementById('satellite-container');
+        const contentCircle = document.getElementById('content-circle');
+        const contentId = document.getElementById('content-id');
+        const contentTitle = document.getElementById('content-title');
+        const contentText = document.getElementById('content-text');
+
+        function updateContent(id) {
+            const principle = principles.find(p => p.id === id);
+            if (!principle) return;
+
+            // Update text
+            contentId.innerText = principle.id;
+            contentTitle.innerText = principle.title;
+            contentText.innerText = principle.text;
+
+            // Restart animation
+            contentCircle.classList.remove('animate-fade-in-up-centered');
+            void contentCircle.offsetWidth; // Trigger reflow to restart animation
+            contentCircle.classList.add('animate-fade-in-up-centered');
+        }
+
+        function renderButtons() {
+            container.innerHTML = ''; // Clear existing
+            
+            // Custom angles to shift 1, 2, 3, and 4 to the left to better match the fingers
+            const angles = [-78, -46, -14, 18, 64];
+
+            principles.forEach((principle, index) => {
+                const isActive = activeId === principle.id;
+                const angle = angles[index];
+
+                const button = document.createElement('button');
+                
+                // Base classes
+                let classes = "absolute w-12 h-12 md:w-14 md:h-14 rounded-full flex items-center justify-center text-lg md:text-xl font-bold shadow-lg transition-all duration-300 z-30".split(" ");
+                
+                // Active vs Inactive classes
+                if (isActive) {
+                    classes = classes.concat(['bg-[#532A8C]', 'text-white', 'ring-4', 'ring-[#7ABF49]', 'scale-110']);
+                } else {
+                    classes = classes.concat(['bg-white', 'text-[#532A8C]', 'border-2', 'border-[#C3ACE8]', 'hover:bg-[#F2F2F2]', 'hover:scale-105', 'hover:-translate-y-1']);
+                }
+
+                button.classList.add(...classes);
+                button.innerText = principle.id;
+                button.setAttribute('aria-label', `View principle ${principle.id}: ${principle.title}`);
+
+                // Precise mathematical orbit positioning
+                button.style.top = '0';
+                button.style.left = '0';
+                button.style.transform = `translate(-50%, -50%) rotate(${angle}deg) translateY(calc(-1 * clamp(135px, 17vw, 155px))) rotate(${-angle}deg)`;
+
+                // Click event
+                button.addEventListener('click', () => {
+                    activeId = principle.id;
+                    updateContent(activeId);
+                    renderButtons(); // Re-render to update active styling
+                });
+
+                container.appendChild(button);
+            });
+        }
+
+        // Initial render
+        renderButtons();
+    </script>
+</body>
+</html>
